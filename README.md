@@ -7,10 +7,7 @@ Aplicacion web completa con Spring Boot, React, MySQL y JWT.
 Desde `backend`:
 
 ```powershell
-$env:DB_USERNAME="root"
-$env:DB_PASSWORD="tu_password"
-$env:JWT_SECRET="clave-secreta-larga-y-segura"
-mvn spring-boot:run
+.\mvnw.cmd spring-boot:run
 ```
 
 El backend se ejecuta en `http://localhost:8080`.
@@ -35,3 +32,11 @@ CREATE DATABASE IF NOT EXISTS gestion_estudiantes;
 ```
 
 Configure las variables `DB_USERNAME`, `DB_PASSWORD` y `JWT_SECRET` antes de iniciar el backend.
+
+En Windows, las variables ya pueden configurarse así:
+
+```powershell
+$env:DB_USERNAME="henry"
+$env:DB_PASSWORD="clancito548"
+$env:JWT_SECRET="una-clave-jwt-larga-y-segura"
+```
