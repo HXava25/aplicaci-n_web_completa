@@ -1,0 +1,12 @@
+.idea/
+.vscode/
+*.log
+
+backend/target/
+backend/.mvn/
+
+frontend/node_modules/
+frontend/dist/
+
+*.env
+*.properties.local
